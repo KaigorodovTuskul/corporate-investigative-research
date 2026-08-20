@@ -1,0 +1,4 @@
+interface:
+  display_name: "Corporate Investigative Research"
+  short_description: "Evidence-led company and ownership investigations"
+  default_prompt: "Use $corporate-investigative-research to investigate a company or business group with a source ledger, timeline, ownership map, financial perimeters and a hypothesis register."
