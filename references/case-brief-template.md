@@ -13,8 +13,7 @@ Fill this before searching. Keep the scope explicit; add a question only when th
 
 ## Search lanes
 
-- Always: Russian and English.
-- Optional languages and why they matter:
+- Official/local and cross-border languages and why they matter:
 - User-supplied sources:
 - Required source classes: registries, filings, courts, sanctions, media, industry, social channels, other.
 
@@ -23,6 +22,9 @@ Fill this before searching. Keep the scope explicit; add a question only when th
 - Public-interest risks to check:
 - Sensitive or irrelevant personal data to exclude:
 - Standard of wording for allegations: unproven unless supported by evidence.
+- Confidential, restricted, or potentially material non-public information boundary:
+- Permitted sources, contacts, and external actions:
+- Required legal/compliance review and intended use:
 
 ## Deliverable
 

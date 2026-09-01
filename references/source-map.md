@@ -10,6 +10,7 @@ This is a cross-case routing guide, not a Polymetal-specific checklist. Jurisdic
 | Ownership and beneficiaries | Company shareholder page, exchange notices, registry, annual report, sanctions/beneficial-owner statements, reputable business media | Direct owner, indirect owner, voting rights, treasury shares, free float, control rights, date of snapshot |
 | Transaction chronology | Buyer/seller releases, board or special-committee documents, regulatory approvals, Reuters/RBC/Kommersant/Interfax/RIA | Announcement vs signing vs closing, consideration, debt/dividends, conditions, sanctions permissions |
 | Financial condition | Audited IFRS, issuer report, local statutory accounts, bond reporting, rating agency, investor presentation, Cbonds/Smart-Lab as leads | Reporting perimeter, currency, audited status, continuing/discontinued operations, cash/debt, related-party balances |
+| Russian legal-entity financials and peers | RFSD on Hugging Face, then GIR BO/FNS and filed statements for confirmation | INN/OGRN, pinned dataset revision, RAS unconsolidated perimeter, filing/imputation/outlier flags, period and units |
 | Assets and licenses | Company assets page, annual report, regulator/license register, EBRD/project documents, regional authorities | Legal holder of license, reserve/resource basis, stage, production, end date, JV percentage |
 | Sanctions and regulation | OFAC/EU/UK/Kazakh/Russian official notices, company legal analysis, court/permit documents | Exact entity and date, blocked/non-blocked status, general license, operational consequence |
 | People and relationships | Board biographies, corporate registries, prior filings, official appointments, high-quality profiles | Same person vs namesake, role dates, common employer, ownership vs friendship inference |
@@ -33,6 +34,8 @@ Use separate columns or tables for:
 - local statutory accounts versus IFRS and management metrics.
 
 Do not treat enterprise value, equity consideration, debt assumption, dividends and cash received as the same number. Reconcile them explicitly.
+
+RFSD is a screening and analytical source, not proof of group financials, ownership or wrongdoing. Read [rfsd.md](rfsd.md) before using it.
 
 ## Relationship language
 

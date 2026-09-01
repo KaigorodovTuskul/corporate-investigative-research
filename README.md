@@ -11,6 +11,7 @@ It helps structure current multilingual research across corporate records, regis
 - a chronological event timeline;
 - separate ownership, control, financing and affiliation analysis;
 - financial tables with clearly separated reporting perimeters;
+- revision-pinned RFSD analysis for Russian legal entities when relevant;
 - relationship graphs for people, entities, institutions and assets;
 - maps when geography materially affects the analysis;
 - hypothesis, adverse-event, risk and unresolved-gap registers;
@@ -18,7 +19,7 @@ It helps structure current multilingual research across corporate records, regis
 
 ## Core principles
 
-- Russian and English searches are always used unless the user narrows the scope; other languages are selected case by case.
+- Search languages follow the material jurisdictions and source base; Russian is used when relevant rather than by default for every case.
 - Primary sources are preferred for ownership, transactions, financials, sanctions, courts and governance.
 - Reputable media and industry sources reconstruct chronology and context; forums and social channels are treated as leads.
 - Every material claim must be traceable to a source and carry its limitations.
@@ -35,17 +36,23 @@ It helps structure current multilingual research across corporate records, regis
 |  `- openai.yaml
 `- references/
    |- case-brief-template.md
+   |- rfsd.md
    |- research-pack.md
    `- source-map.md
 ```
 
 ## Installation
 
-Copy or clone this directory into the Codex skills directory:
+On macOS/Linux:
 
-```text
-Windows: %USERPROFILE%\.codex\skills\corporate-investigative-research
-macOS/Linux: ~/.codex/skills/corporate-investigative-research
+```bash
+git clone https://github.com/KaigorodovTuskul/codex-skill-corporate-investigative-research.git ~/.agents/skills/corporate-investigative-research
+```
+
+On Windows PowerShell:
+
+```powershell
+git clone https://github.com/KaigorodovTuskul/codex-skill-corporate-investigative-research.git "$env:USERPROFILE\.agents\skills\corporate-investigative-research"
 ```
 
 The skill is configured for automatic discovery and can also be invoked explicitly as:
